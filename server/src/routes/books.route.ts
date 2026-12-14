@@ -17,8 +17,6 @@ router.get("/all", optionalAuth, async (req, res) => {
     const page = Math.max(1, Number(req.query.page) || 1);
     const limit = Math.min(50, Math.max(1, Number(req.query.limit) || 12));
 
-    console.log({ search, sort, page, limit });
-
     const where: Prisma.BookWhereInput = {};
 
     if (userId) {

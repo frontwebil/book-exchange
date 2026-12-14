@@ -46,7 +46,10 @@ router.post("/", async (req, res) => {
       return;
     }
 
-    const owner = await prisma.user.findUnique({ where: { id: ownerId } });
+    const owner = await prisma.user.findUnique({
+      where: { id: ownerId },
+      select: { id: true },
+    });
 
     if (!owner) {
       res.status(400).json({ message: "Owner not found" });
@@ -109,7 +112,10 @@ router.patch("/:id", async (req, res) => {
       return;
     }
 
-    const owner = await prisma.user.findUnique({ where: { id: ownerId } });
+    const owner = await prisma.user.findUnique({
+      where: { id: ownerId },
+      select: { id: true },
+    });
 
     if (!owner) {
       res.status(400).json({ message: "Owner not found" });

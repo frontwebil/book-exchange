@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-import { FormDialogFooter } from "@/components/form-dialog-footer/form-dialog-footer";
+import { FormDialogFooter } from "@/components/common/form-dialog-footer";
 import {
   Dialog,
   DialogContent,

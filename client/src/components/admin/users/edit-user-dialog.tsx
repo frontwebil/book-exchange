@@ -19,7 +19,7 @@ import { updateAdminUser } from "@/lib/api/admin";
 import { getErrorMessage } from "@/lib/get-error-message";
 import type { AdminUser, Role } from "@/types/types";
 
-import { FormDialogFooter } from "@/components/form-dialog-footer/form-dialog-footer";
+import { FormDialogFooter } from "@/components/common/form-dialog-footer";
 import { RoleSelect } from "./role-select";
 
 interface EditUserDialogProps {

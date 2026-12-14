@@ -6,9 +6,9 @@ import { useAdminUsers } from "@/hooks/use-admin-users";
 import { useAuthStore } from "@/lib/store/auth.store";
 import type { AdminUser } from "@/types/types";
 
-import { AdminEmpty, AdminLoading } from "../admin-states";
-import { AdminToolbar } from "../admin-toolbar";
-import { matchesSearch } from "../matches-search";
+import { AdminEmpty, AdminLoading } from "@/components/admin/admin-states";
+import { AdminToolbar } from "@/components/admin/admin-toolbar";
+import { matchesSearch } from "@/components/admin/matches-search";
 import { DeleteUserDialog } from "./delete-user-dialog";
 import { EditUserDialog } from "./edit-user-dialog";
 import { UsersTable } from "./users-table";

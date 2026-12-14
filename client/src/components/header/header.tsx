@@ -31,10 +31,10 @@ export function Header() {
                 to="/login"
                 className={cn(buttonVariants({ variant: "ghost" }))}
               >
-                Sign In
+                Sign in
               </Link>
               <Link to="/register" className={cn(buttonVariants())}>
-                Sign Up
+                Sign up
               </Link>
             </>
           ) : (
@@ -49,11 +49,11 @@ export function Header() {
                   Admin panel
                 </Link>
               )}
-              <Link to={"/me"} className="text-sm text-muted-foreground">
+              <Link to="/me" className="text-sm text-muted-foreground">
                 {user.fullName}
               </Link>
               <Button variant="ghost" onClick={handleLogout}>
-                Logout
+                Log out
               </Button>
             </>
           )}

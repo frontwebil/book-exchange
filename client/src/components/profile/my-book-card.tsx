@@ -1,3 +1,7 @@
+import { Pencil, Trash2 } from "lucide-react";
+
+import { BookCover } from "@/components/book/book-cover";
+import { Button } from "@/components/ui/button";
 import {
   Card,
   CardDescription,
@@ -5,37 +9,21 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { BookOpen, Pencil, Trash2 } from "lucide-react";
 import type { UserBook } from "@/types/types";
-import { Button } from "@/components/ui/button";
 
-export function MyBookCard({
-  book,
-  onEdit,
-  onDelete,
-}: {
+interface MyBookCardProps {
   book: UserBook;
   onEdit: () => void;
   onDelete: () => void;
-}) {
+}
+
+export function MyBookCard({ book, onEdit, onDelete }: MyBookCardProps) {
   return (
     <Card className="pt-0">
-      {book.photo ? (
-        <img
-          src={book.photo}
-          alt={book.name}
-          className="aspect-[3/4] w-full rounded-t-xl object-cover"
-        />
-      ) : (
-        <div className="flex aspect-[3/4] w-full items-center justify-center rounded-t-xl bg-muted text-muted-foreground">
-          <BookOpen className="size-10" />
-        </div>
-      )}
+      <BookCover photo={book.photo} title={book.name} className="rounded-t-xl" />
       <CardHeader>
         <CardTitle className="line-clamp-1">{book.name}</CardTitle>
-        <CardDescription className="line-clamp-1">
-          {book.author}
-        </CardDescription>
+        <CardDescription className="line-clamp-1">{book.author}</CardDescription>
       </CardHeader>
       <CardFooter className="gap-2">
         <Button variant="outline" size="sm" className="flex-1" onClick={onEdit}>

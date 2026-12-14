@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import axios from "axios";
 
 import { toast } from "@/components/ui/toast";
-import { api } from "@/lib/axios";
+import { getBook } from "@/lib/api/books";
 import { useAuthStore } from "@/lib/store/auth.store";
 import type { BookDetails } from "@/types/types";
 
@@ -22,12 +22,7 @@ export function useBook(id: string | undefined) {
       try {
         setLoading(true);
         setNotFound(false);
-
-        const { data } = await api.get<{ book: BookDetails }>(`/books/${id}`, {
-          signal: controller.signal,
-        });
-
-        setBook(data.book);
+        setBook(await getBook(id, controller.signal));
       } catch (error) {
         if (axios.isCancel(error)) return;
 

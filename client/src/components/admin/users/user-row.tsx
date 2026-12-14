@@ -1,7 +1,7 @@
 import { TableCell, TableRow } from "@/components/ui/table";
 import type { AdminUser } from "@/types/types";
 
-import { RowActions } from "../row-actions";
+import { RowActions } from "@/components/admin/row-actions";
 import { RoleBadge } from "./role-badge";
 import { UserAvatar } from "./user-avatar";
 

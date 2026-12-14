@@ -1,7 +1,7 @@
-import { Outlet } from "react-router"
+import { Outlet } from "react-router";
 
-import { Header } from "@/components/header/header"
-import { Toaster } from "@/components/ui/toast"
+import { Header } from "@/components/header/header";
+import { Toaster } from "@/components/ui/toast";
 
 export default function RootLayout() {
   return (
@@ -12,5 +12,5 @@ export default function RootLayout() {
         <Outlet />
       </main>
     </div>
-  )
+  );
 }

@@ -21,6 +21,17 @@ const colors = {
   primaryForeground: "#fafafa",
 };
 
+const htmlEntities: Record<string, string> = {
+  "&": "&amp;",
+  "<": "&lt;",
+  ">": "&gt;",
+  '"': "&quot;",
+  "'": "&#39;",
+};
+
+export const escapeHtml = (value: string) =>
+  value.replace(/[&<>"']/g, (char) => htmlEntities[char] ?? char);
+
 const font =
   "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
 
@@ -48,13 +59,17 @@ ${offeredBooksText}
 Sender's email: ${senderEmail}
 `;
 
+  const safeSenderName = escapeHtml(senderName);
+  const safeSenderEmail = escapeHtml(senderEmail);
+  const safeRequestedBookName = escapeHtml(requestedBook.name);
+
   const offeredBooksHtml = offeredBooks.length
     ? offeredBooks
         .map(
           (book) => `
             <tr>
               <td style="padding: 10px 0; border-bottom: 1px solid ${colors.border}; font-size: 14px;">
-                <a href="${book.url}" style="color: ${colors.foreground}; text-decoration: underline; text-underline-offset: 3px;">${book.name}</a>
+                <a href="${book.url}" style="color: ${colors.foreground}; text-decoration: underline; text-underline-offset: 3px;">${escapeHtml(book.name)}</a>
               </td>
             </tr>`,
         )
@@ -73,12 +88,12 @@ Sender's email: ${senderEmail}
 
         <h1 style="margin: 0 0 8px; font-size: 20px; font-weight: 600; color: ${colors.foreground};">New exchange request</h1>
         <p style="margin: 0 0 24px; font-size: 14px; line-height: 1.6; color: ${colors.text};">
-          <strong style="color: ${colors.foreground};">${senderName}</strong> wants to exchange your book:
+          <strong style="color: ${colors.foreground};">${safeSenderName}</strong> wants to exchange your book:
         </p>
 
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border: 1px solid ${colors.border}; border-radius: 8px;">
           <tr>
-            <td style="padding: 14px 16px; font-size: 15px; font-weight: 600; color: ${colors.foreground};">${requestedBook.name}</td>
+            <td style="padding: 14px 16px; font-size: 15px; font-weight: 600; color: ${colors.foreground};">${safeRequestedBookName}</td>
             <td align="right" style="padding: 14px 16px;">
               <a href="${requestedBook.url}" style="font-size: 13px; color: ${colors.muted}; text-decoration: none;">View book &rarr;</a>
             </td>
@@ -93,13 +108,13 @@ Sender's email: ${senderEmail}
         <table role="presentation" cellpadding="0" cellspacing="0" style="margin-top: 32px;">
           <tr>
             <td style="background: ${colors.primary}; border-radius: 8px;">
-              <a href="mailto:${senderEmail}" style="display: inline-block; padding: 10px 18px; font-size: 14px; font-weight: 500; color: ${colors.primaryForeground}; text-decoration: none;">Reply to ${senderName}</a>
+              <a href="mailto:${safeSenderEmail}" style="display: inline-block; padding: 10px 18px; font-size: 14px; font-weight: 500; color: ${colors.primaryForeground}; text-decoration: none;">Reply to ${safeSenderName}</a>
             </td>
           </tr>
         </table>
 
         <p style="margin: 24px 0 0; padding-top: 24px; border-top: 1px solid ${colors.border}; font-size: 13px; line-height: 1.6; color: ${colors.muted};">
-          Sender's email: <a href="mailto:${senderEmail}" style="color: ${colors.muted};">${senderEmail}</a>
+          Sender's email: <a href="mailto:${safeSenderEmail}" style="color: ${colors.muted};">${safeSenderEmail}</a>
         </p>
       </td>
     </tr>

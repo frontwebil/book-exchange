@@ -3,7 +3,7 @@ import { Link } from "react-router";
 import { TableCell, TableRow } from "@/components/ui/table";
 import type { AdminBook } from "@/types/types";
 
-import { RowActions } from "../row-actions";
+import { RowActions } from "@/components/admin/row-actions";
 import { BookThumb } from "./book-thumb";
 
 interface BookRowProps {

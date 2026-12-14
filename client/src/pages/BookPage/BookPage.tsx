@@ -9,7 +9,7 @@ import { Spinner } from "@/components/ui/spinner";
 import { useBook } from "@/hooks/use-book";
 import { useAuthStore } from "@/lib/store/auth.store";
 
-export function BookPage() {
+export default function BookPage() {
   const { id } = useParams();
   const userId = useAuthStore((state) => state.user?.id);
   const { book, loading, notFound } = useBook(id);
@@ -39,7 +39,11 @@ export function BookPage() {
       <BackToCatalogLink variant="ghost" />
 
       <div className="grid grid-cols-[280px_1fr] gap-10">
-        <BookCover photo={book.photo} title={book.name} />
+        <BookCover
+          photo={book.photo}
+          title={book.name}
+          className="rounded-xl shadow-sm"
+        />
 
         <div className="flex flex-col gap-6">
           <div className="flex flex-col gap-2">

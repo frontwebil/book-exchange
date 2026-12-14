@@ -7,9 +7,9 @@ import { useAdminBooks } from "@/hooks/use-admin-books";
 import { useAdminUsers } from "@/hooks/use-admin-users";
 import type { AdminBook } from "@/types/types";
 
-import { AdminEmpty, AdminLoading } from "../admin-states";
-import { AdminToolbar } from "../admin-toolbar";
-import { matchesSearch } from "../matches-search";
+import { AdminEmpty, AdminLoading } from "@/components/admin/admin-states";
+import { AdminToolbar } from "@/components/admin/admin-toolbar";
+import { matchesSearch } from "@/components/admin/matches-search";
 import { AdminAddBookDialog } from "./add-book-dialog";
 import { BooksTable } from "./books-table";
 import { AdminDeleteBookDialog } from "./delete-book-dialog";

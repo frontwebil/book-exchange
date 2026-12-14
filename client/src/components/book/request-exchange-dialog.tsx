@@ -1,5 +1,4 @@
 import { useState } from "react";
-import axios from "axios";
 import { Send } from "lucide-react";
 
 import {
@@ -15,18 +14,9 @@ import {
 import { Button } from "@/components/ui/button";
 import { Spinner } from "@/components/ui/spinner";
 import { toast } from "@/components/ui/toast";
-import { api } from "@/lib/axios";
+import { sendExchangeRequest } from "@/lib/api/books";
+import { getErrorMessage } from "@/lib/get-error-message";
 import type { BookDetails } from "@/types/types";
-
-const sendExchangeRequest = (bookId: string) =>
-  api.post("/user/send-request", { bookId });
-
-const getErrorMessage = (error: unknown) => {
-  if (axios.isAxiosError(error) && error.response?.data?.message) {
-    return error.response.data.message;
-  }
-  return "Failed to send request";
-};
 
 interface RequestExchangeDialogProps {
   book: BookDetails;
@@ -54,7 +44,9 @@ export function RequestExchangeDialog({
         success: {
           description: `Request sent! ${book.owner.fullName} will get an email.`,
         },
-        error: (error) => ({ description: getErrorMessage(error) }),
+        error: (error) => ({
+          description: getErrorMessage(error, "Failed to send request"),
+        }),
       })
       .then(
         () => true,

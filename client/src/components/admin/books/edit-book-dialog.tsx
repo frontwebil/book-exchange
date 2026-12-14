@@ -12,7 +12,7 @@ import { updateAdminBook } from "@/lib/api/admin";
 import { getErrorMessage } from "@/lib/get-error-message";
 import type { AdminBook, AdminBookInput, AdminUser } from "@/types/types";
 
-import { FormDialogFooter } from "@/components/form-dialog-footer/form-dialog-footer";
+import { FormDialogFooter } from "@/components/common/form-dialog-footer";
 import { BookFormFields } from "./book-form-fields";
 
 interface AdminEditBookDialogProps {

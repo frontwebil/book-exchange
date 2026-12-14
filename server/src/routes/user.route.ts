@@ -1,76 +1,85 @@
 import { Router } from "express";
-import { requireAuth } from "../middleware/auth.middleware.js";
+
 import { prisma } from "../config/prisma.js";
-import { sendEmail } from "../utils/mailer.js";
+import { requireAuth } from "../middleware/auth.middleware.js";
 import { exchangeRequestEmail } from "../utils/exchange-request-email.js";
+import { sendEmail } from "../utils/mailer.js";
 
 const router = Router();
+
+const bookUrl = (id: string) => `${process.env.CLIENT_URL}/books/${id}`;
 
 router.use(requireAuth);
 
 router.post("/send-request", async (req, res) => {
   try {
     const { bookId } = req.body;
-    const senderId = req.user?.userId;
+    const senderId = req.user!.userId;
 
-    if (!senderId) {
-      return res.status(404).json({
-        message: "Sender Id not found",
-      });
+    if (typeof bookId !== "string" || !bookId.trim()) {
+      res.status(400).json({ message: "Book id is required" });
+      return;
     }
 
-    const requestBook = await prisma.book.findUnique({
-      where: {
-        id: bookId,
-      },
+    const requestedBook = await prisma.book.findUnique({
+      where: { id: bookId },
       select: {
-        owner: true,
-        name: true,
         id: true,
+        name: true,
+        ownerId: true,
+        owner: { select: { email: true } },
       },
     });
 
-    if (!requestBook) {
-      return res.status(404).json({
-        message: "Book not found",
-      });
+    if (!requestedBook) {
+      res.status(404).json({ message: "Book not found" });
+      return;
     }
 
-    const senderUser = await prisma.user.findUnique({
+    if (requestedBook.ownerId === senderId) {
+      res
+        .status(400)
+        .json({ message: "You cannot request an exchange for your own book" });
+      return;
+    }
+
+    const sender = await prisma.user.findUnique({
       where: { id: senderId },
       select: {
         fullName: true,
         email: true,
-        books: true,
+        books: { select: { id: true, name: true } },
       },
     });
 
-    if (!senderUser) {
-      return res.status(404).json({
-        message: "Sender not found",
-      });
+    if (!sender) {
+      res.status(401).json({ message: "User no longer exists" });
+      return;
     }
 
-    const bookUrl = (id: string) => `${process.env.CLIENT_URL}/books/${id}`;
-
     const email = exchangeRequestEmail({
-      senderName: senderUser.fullName,
-      senderEmail: senderUser.email,
-      requestedBook: { name: requestBook.name, url: bookUrl(requestBook.id) },
-      offeredBooks: senderUser.books.map((book) => ({
+      senderName: sender.fullName,
+      senderEmail: sender.email,
+      requestedBook: {
+        name: requestedBook.name,
+        url: bookUrl(requestedBook.id),
+      },
+      offeredBooks: sender.books.map((book) => ({
         name: book.name,
         url: bookUrl(book.id),
       })),
     });
 
-    await sendEmail({ to: requestBook.owner.email, ...email });
-
-    return res.status(200).json({
-      message: "Request sent successfully",
+    await sendEmail({
+      to: requestedBook.owner.email,
+      replyTo: sender.email,
+      ...email,
     });
+
+    res.json({ message: "Request sent successfully" });
   } catch (error) {
     console.error("Send request error:", error);
-    return res.status(500).json({ message: "Internal server error" });
+    res.status(500).json({ message: "Internal server error" });
   }
 });
 

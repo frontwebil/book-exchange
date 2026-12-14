@@ -1,4 +1,4 @@
-import { LoginForm } from "@/components/login-form/login-form";
+import { LoginForm } from "@/components/auth/login-form";
 import { useAuthStore } from "@/lib/store/auth.store";
 import { Navigate } from "react-router";
 
