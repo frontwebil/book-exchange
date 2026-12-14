@@ -1,0 +1,338 @@
+[
+  {
+    "fullName": "Olena Kovalenko",
+    "email": "olena.kovalenko@example.com",
+    "books": [
+      {
+        "name": "Pride and Prejudice",
+        "author": "Jane Austen",
+        "photo": "https://covers.openlibrary.org/b/id/14348537-L.jpg",
+        "description": "Elizabeth Bennet is a sharp-witted young woman from a country family whose mother has one goal: marrying off all five daughters. Her first meeting with the proud Mr. Darcy ends in mutual dislike, but slowly both realize how wrong they were about each other. An ironic story about first impressions, class prejudice and learning to admit your own mistakes."
+      },
+      {
+        "name": "Jane Eyre",
+        "author": "Charlotte Brontë",
+        "photo": "https://covers.openlibrary.org/b/id/8235363-L.jpg",
+        "description": "Orphaned Jane survives a cruel childhood and a harsh charity school before becoming a governess at Thornfield Hall. Feelings grow between her and the brooding master of the house, Mr. Rochester, but the mansion hides a terrible secret. A novel about dignity, independence and a woman's right to choose her own path."
+      },
+      {
+        "name": "Wuthering Heights",
+        "author": "Emily Brontë",
+        "photo": "https://covers.openlibrary.org/b/id/12818862-L.jpg",
+        "description": "On the lonely Yorkshire moors the fates of two families, the Earnshaws and the Lintons, become tangled together. The fierce, destructive love between Catherine and the foundling Heathcliff turns into revenge that lasts for generations. A dark, stormy book where the emotions are as wild as the landscape."
+      },
+      {
+        "name": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "photo": "https://covers.openlibrary.org/b/id/10590366-L.jpg",
+        "description": "Summer 1922, Long Island. The mysterious millionaire Jay Gatsby throws lavish parties for a single reason: to win back Daisy, the woman he loved five years ago. A short but precise novel about the American Dream, money and the illusions people pay dearly for."
+      },
+      {
+        "name": "The Picture of Dorian Gray",
+        "author": "Oscar Wilde",
+        "photo": "https://covers.openlibrary.org/b/id/14314858-L.jpg",
+        "description": "Young and beautiful Dorian Gray wishes he could stay young forever, and somehow the wish comes true: his portrait ages instead of him. The deeper Dorian sinks into vice, the uglier the face on the canvas becomes. An elegant, witty novel about beauty, morality and the price of eternal youth."
+      },
+      {
+        "name": "Madame Bovary",
+        "author": "Gustave Flaubert",
+        "photo": "https://covers.openlibrary.org/b/id/12993424-L.jpg",
+        "description": "Emma, raised on romantic novels, marries a country doctor and quickly grows bored with ordinary life. Searching for passion, she takes lovers and runs up debts that pull her deeper and deeper. One of the first great realist novels, and still surprisingly modern."
+      }
+    ]
+  },
+  {
+    "fullName": "Andrii Shevchuk",
+    "email": "andrii.shevchuk@example.com",
+    "books": [
+      {
+        "name": "Dune",
+        "author": "Frank Herbert",
+        "photo": "https://covers.openlibrary.org/b/id/11481354-L.jpg",
+        "description": "Young Paul Atreides and his family move to the desert planet Arrakis, the only source of the most valuable substance in the universe, the spice. After betrayal and his father's death, Paul finds shelter among the mysterious Fremen and becomes part of an ancient prophecy. An epic saga about politics, ecology, religion and power."
+      },
+      {
+        "name": "Foundation",
+        "author": "Isaac Asimov",
+        "photo": "https://covers.openlibrary.org/b/id/14612610-L.jpg",
+        "description": "Mathematician Hari Seldon predicts the inevitable fall of the Galactic Empire and thirty thousand years of chaos to follow. To shorten the dark age to a thousand years, he sets up the Foundation, a store of human knowledge at the edge of the galaxy. A science fiction classic about how ideas and calculation can change history."
+      },
+      {
+        "name": "Neuromancer",
+        "author": "William Gibson",
+        "photo": "https://covers.openlibrary.org/b/id/283860-L.jpg",
+        "description": "Case was once the best hacker in cyberspace until a betrayal left him unable to jack into the network. A mysterious employer restores the ability in exchange for his part in a very dangerous job. The novel that defined cyberpunk and gave the world the word \"cyberspace\"."
+      },
+      {
+        "name": "Fahrenheit 451",
+        "author": "Ray Bradbury",
+        "photo": "https://covers.openlibrary.org/b/id/12993656-L.jpg",
+        "description": "In a future world firemen don't put out fires, they burn books, because reading is forbidden. Fireman Guy Montag begins to wonder for the first time what could be so dangerous between the pages. A short, unsettling dystopia about censorship, indifference and the power of words."
+      },
+      {
+        "name": "The Martian",
+        "author": "Andy Weir",
+        "photo": "https://covers.openlibrary.org/b/id/11447888-L.jpg",
+        "description": "A dust storm forces the crew to abandon Mars in a hurry, believing astronaut Mark Watney is dead. But Mark survived, and now he has to stay alive on an alien planet until rescue comes, with nothing but leftover equipment, potatoes and a sense of humor. A tense and very funny story about engineering ingenuity."
+      },
+      {
+        "name": "Solaris",
+        "author": "Stanisław Lem",
+        "photo": "https://covers.openlibrary.org/b/id/12313764-L.jpg",
+        "description": "Psychologist Kris Kelvin arrives at a research station orbiting a planet covered by a living ocean. The scientists on board act strangely, and soon Kris is visited by a woman who died many years ago. A philosophical novel about the limits of human knowledge and the impossibility of understanding something truly alien."
+      }
+    ]
+  },
+  {
+    "fullName": "Mariia Bondarenko",
+    "email": "mariia.bondarenko@example.com",
+    "books": [
+      {
+        "name": "A Game of Thrones",
+        "author": "George R. R. Martin",
+        "photo": "https://covers.openlibrary.org/b/id/9269962-L.jpg",
+        "description": "In the Seven Kingdoms summers last for years and winter can last a lifetime, and winter is coming. Lord Eddard Stark reluctantly becomes Hand of the King and finds himself at the center of intrigues where everyone plays for their own side. The first book of A Song of Ice and Fire, with dozens of characters and unpredictable twists."
+      },
+      {
+        "name": "The Name of the Wind",
+        "author": "Patrick Rothfuss",
+        "photo": "https://covers.openlibrary.org/b/id/11480483-L.jpg",
+        "description": "The quiet owner of a village inn is really the legendary Kvothe, the hero of countless songs. He agrees to tell the true story of his life, from a traveling troupe and the streets of a poor city to his studies at the University of magic. Slow, poetic fantasy about music, knowledge and the power of true names."
+      },
+      {
+        "name": "A Wizard of Earthsea",
+        "author": "Ursula K. Le Guin",
+        "photo": "https://covers.openlibrary.org/b/id/13617691-L.jpg",
+        "description": "Ged, a boy from the island of Gont, shows a rare talent for magic and goes to study on the island of Roke. Out of pride he releases a dark shadow into the world, and now he must either run from it or turn and face it. A wise, concise tale about growing up and taking responsibility for your own power."
+      },
+      {
+        "name": "Harry Potter and the Philosopher's Stone",
+        "author": "J. K. Rowling",
+        "photo": "https://covers.openlibrary.org/b/id/15155833-L.jpg",
+        "description": "Eleven-year-old Harry lives in a cupboard under the stairs until a letter arrives from Hogwarts School of Witchcraft and Wizardry. There he finds real friends, Quidditch and a mystery connected to the death of his parents. The first book of the series that made millions of readers fall in love with magic."
+      },
+      {
+        "name": "American Gods",
+        "author": "Neil Gaiman",
+        "photo": "https://covers.openlibrary.org/b/id/8494659-L.jpg",
+        "description": "Shadow gets out of prison only to learn that his wife has died. He takes a job as bodyguard to the mysterious Mr. Wednesday and is drawn into a war between the old gods brought to America by immigrants and the new gods of media and technology. A strange, atmospheric road story about belief and memory."
+      },
+      {
+        "name": "The Last Wish",
+        "author": "Andrzej Sapkowski",
+        "photo": "https://covers.openlibrary.org/b/id/7360819-L.jpg",
+        "description": "Geralt of Rivia is a witcher, a mutant who hunts monsters for money. In this story collection he meets a cursed princess, the sorceress Yennefer and the bard Dandelion, while familiar fairy tales take an unexpectedly harsh turn. This is where the famous Witcher saga begins."
+      }
+    ]
+  },
+  {
+    "fullName": "Dmytro Melnyk",
+    "email": "dmytro.melnyk@example.com",
+    "books": [
+      {
+        "name": "Sapiens: A Brief History of Humankind",
+        "author": "Yuval Noah Harari",
+        "photo": "https://covers.openlibrary.org/b/id/8634250-L.jpg",
+        "description": "How did an unremarkable species of ape come to rule the planet? Harari explains human history through a few revolutions, cognitive, agricultural and scientific, and shows that money, nations and religions all rest on shared fictions. A lively book that makes you look at familiar things in a new way."
+      },
+      {
+        "name": "Thinking, Fast and Slow",
+        "author": "Daniel Kahneman",
+        "photo": "https://covers.openlibrary.org/b/id/13290711-L.jpg",
+        "description": "A Nobel laureate describes two systems of thinking: one fast and intuitive, the other slow and logical. With simple examples he shows how we make systematic errors when judging risks, probabilities and our own decisions. A useful read for anyone who wants to understand how decisions are really made."
+      },
+      {
+        "name": "Atomic Habits",
+        "author": "James Clear",
+        "photo": "https://covers.openlibrary.org/b/id/12539702-L.jpg",
+        "description": "Big changes are built from tiny daily improvements. The author offers a practical system for making good habits obvious, attractive, easy and satisfying, and bad habits the opposite. Plenty of concrete advice you can start using tomorrow."
+      },
+      {
+        "name": "Guns, Germs, and Steel",
+        "author": "Jared Diamond",
+        "photo": "https://covers.openlibrary.org/b/id/7884018-L.jpg",
+        "description": "Why did Europeans conquer the Americas and not the other way around? Diamond looks for the answer not in the people themselves but in geography, climate and the plants and animals available to them. A broad view of thirteen thousand years of history that explains where inequality between continents came from."
+      },
+      {
+        "name": "The Selfish Gene",
+        "author": "Richard Dawkins",
+        "photo": "https://covers.openlibrary.org/b/id/133936-L.jpg",
+        "description": "Dawkins suggests looking at evolution from the point of view of the gene rather than the individual or the species. Seen this way, altruism, care for relatives and cooperation in the animal world suddenly make sense. This is also the book that first introduced the word \"meme\"."
+      },
+      {
+        "name": "A Brief History of Time",
+        "author": "Stephen Hawking",
+        "photo": "https://covers.openlibrary.org/b/id/10432365-L.jpg",
+        "description": "How did the universe begin, what are black holes, and can time run backwards? Hawking explains the hardest ideas of modern physics with almost no formulas and plenty of humor. A popular science classic for anyone curious about how the cosmos works."
+      }
+    ]
+  },
+  {
+    "fullName": "Iryna Tkachenko",
+    "email": "iryna.tkachenko@example.com",
+    "books": [
+      {
+        "name": "Shadows of Forgotten Ancestors",
+        "author": "Mykhailo Kotsiubynsky",
+        "photo": "",
+        "description": "Ivan, a young Hutsul, and Marichka fall in love despite an old feud between their families. After Marichka dies, Ivan wanders the mountains, and the real world blends more and more with pagan beliefs. A poetic novella about love, loss and the magic of the Carpathians."
+      },
+      {
+        "name": "The Forest Song",
+        "author": "Lesya Ukrainka",
+        "photo": "https://covers.openlibrary.org/b/id/13270722-L.jpg",
+        "description": "Mavka, a spirit of the forest, falls in love with Lukash, a village boy who enchants her with his flute. But the human world, with its routine, envy and calculation, proves hostile to a forest soul. A fairy-tale drama about love, freedom and betraying your own dream."
+      },
+      {
+        "name": "Zakhar Berkut",
+        "author": "Ivan Franko",
+        "photo": "https://covers.openlibrary.org/b/id/6071630-L.jpg",
+        "description": "The 13th century, the Carpathian community of Tukhlia. Wise elder Zakhar Berkut leads his people against the Mongol army and the traitorous boyar Tuhar Vovk. A historical novel about a community that chooses freedom and the price it has to pay."
+      },
+      {
+        "name": "Voroshilovgrad",
+        "author": "Serhiy Zhadan",
+        "photo": "https://covers.openlibrary.org/b/id/12649478-L.jpg",
+        "description": "Herman gets a call saying his brother has vanished and returns to his hometown in eastern Ukraine to look after an old gas station for a few days. A few days turn into much longer, and he ends up standing against people who want to take the land. A novel about friendship, loyalty and a place that won't let you go."
+      },
+      {
+        "name": "The Museum of Abandoned Secrets",
+        "author": "Oksana Zabuzhko",
+        "photo": "https://covers.openlibrary.org/b/id/7624755-L.jpg",
+        "description": "Journalist Daryna Hoshchynska is making a documentary when she comes across an old photograph from the time of the Ukrainian Insurgent Army. Untangling its story, she uncovers three generations connected by love, betrayal and war. A big novel about memory and the hidden history of 20th-century Ukraine."
+      },
+      {
+        "name": "Felix Austria",
+        "author": "Sophia Andrukhovych",
+        "photo": "",
+        "description": "Stanislaviv in the early 20th century. The maid Stefa has devoted her whole life to her mistress Adele, a childhood friend she grew up with like a sister. When a circus comes to town and a strange guest enters the house, the fragile world of \"happy Austria\" begins to crumble. A subtle novel about dependence and love."
+      }
+    ]
+  },
+  {
+    "fullName": "Oleksandr Savchenko",
+    "email": "oleksandr.savchenko@example.com",
+    "books": [
+      {
+        "name": "Murder on the Orient Express",
+        "author": "Agatha Christie",
+        "photo": "https://covers.openlibrary.org/b/id/11100465-L.jpg",
+        "description": "A snowdrift stops the train in the middle of the Balkans, and in the morning a passenger is found stabbed twelve times in his compartment. Hercule Poirot must find the killer among the passengers, each of whom seems to have a perfect alibi. One of the most famous detective stories, with an ending you won't forget."
+      },
+      {
+        "name": "The Hound of the Baskervilles",
+        "author": "Arthur Conan Doyle",
+        "photo": "https://covers.openlibrary.org/b/id/8063264-L.jpg",
+        "description": "An old legend of a hellish hound haunts the Baskerville family, and the latest of them is found dead on the moors. Sherlock Holmes and Dr. Watson take the case to save the heir. An atmospheric mystery where the fog and the moors are as frightening as the puzzle itself."
+      },
+      {
+        "name": "The Girl with the Dragon Tattoo",
+        "author": "Stieg Larsson",
+        "photo": "https://covers.openlibrary.org/b/id/15479019-L.jpg",
+        "description": "Journalist Mikael Blomkvist agrees to investigate the disappearance of a girl forty years ago on an island owned by a powerful family. He is helped by Lisbeth Salander, a withdrawn but brilliant hacker. A dark Scandinavian thriller about old crimes and family secrets."
+      },
+      {
+        "name": "Gone Girl",
+        "author": "Gillian Flynn",
+        "photo": "https://covers.openlibrary.org/b/id/8368314-L.jpg",
+        "description": "On their fifth wedding anniversary Amy Dunne disappears, and all the evidence points to her husband Nick. The story alternates between his version of events and Amy's diary, and with every chapter it gets harder to know whom to believe. A psychological thriller about marriage, lies and manipulation."
+      },
+      {
+        "name": "The Da Vinci Code",
+        "author": "Dan Brown",
+        "photo": "https://covers.openlibrary.org/b/id/9255229-L.jpg",
+        "description": "The curator of the Louvre is found dead, leaving behind a coded message. Symbologist Robert Langdon and cryptologist Sophie Neveu follow a trail of ciphers hidden in the works of Leonardo da Vinci. A fast-paced thriller full of puzzles, secret societies and chases."
+      },
+      {
+        "name": "The Silence of the Lambs",
+        "author": "Thomas Harris",
+        "photo": "https://covers.openlibrary.org/b/id/8580475-L.jpg",
+        "description": "FBI trainee Clarice Starling is sent to interview the imprisoned psychiatrist and cannibal Hannibal Lecter. His help is needed to catch a serial killer, but Lecter is playing his own game. A tense thriller where the scariest scenes are conversations."
+      }
+    ]
+  },
+  {
+    "fullName": "Nataliia Kravchenko",
+    "email": "nataliia.kravchenko@example.com",
+    "books": [
+      {
+        "name": "One Hundred Years of Solitude",
+        "author": "Gabriel García Márquez",
+        "photo": "https://covers.openlibrary.org/b/id/15332241-L.jpg",
+        "description": "The story of seven generations of the Buendía family and the fictional town of Macondo, from its founding to its decline. Miracles weave into everyday life so naturally that yellow butterflies and rain lasting for years don't seem strange at all. The peak of magical realism, about memory, solitude and the cycles of history."
+      },
+      {
+        "name": "The Book Thief",
+        "author": "Markus Zusak",
+        "photo": "https://covers.openlibrary.org/b/id/15267110-L.jpg",
+        "description": "Nazi Germany, 1939. Liesel, a girl placed with a foster family, steals books and learns to read, while a Jewish man hides in their basement. The story is told by Death itself, an unexpectedly compassionate narrator. A moving book about the power of words in the darkest times."
+      },
+      {
+        "name": "The Kite Runner",
+        "author": "Khaled Hosseini",
+        "photo": "https://covers.openlibrary.org/b/id/14846827-L.jpg",
+        "description": "Amir grows up in a wealthy family in Kabul and is friends with Hassan, the son of their servant. One day he betrays his friend, and the guilt follows him for years, even after he moves to America. A piercing story about friendship, guilt and the chance of redemption."
+      },
+      {
+        "name": "Norwegian Wood",
+        "author": "Haruki Murakami",
+        "photo": "https://covers.openlibrary.org/b/id/2237620-L.jpg",
+        "description": "On a plane, thirty-seven-year-old Toru hears a Beatles song and remembers his student years in late-1960s Tokyo. He was torn between fragile Naoko, who could not recover from the death of someone close, and lively Midori. A nostalgic novel about first love, loss and growing up."
+      },
+      {
+        "name": "The Name of the Rose",
+        "author": "Umberto Eco",
+        "photo": "https://covers.openlibrary.org/b/id/15023290-L.jpg",
+        "description": "1327, a Benedictine abbey in Italy. The Franciscan friar William of Baskerville and his novice Adso investigate a series of mysterious deaths tied to a secret library. An intellectual mystery where the stakes are a forbidden book and the very right to laugh."
+      },
+      {
+        "name": "The Shadow of the Wind",
+        "author": "Carlos Ruiz Zafón",
+        "photo": "https://covers.openlibrary.org/b/id/10107644-L.jpg",
+        "description": "Barcelona, 1945. A father takes ten-year-old Daniel to the Cemetery of Forgotten Books, where the boy picks a novel by the little-known author Julián Carax. Later it turns out that someone is destroying every copy of Carax's books, and Daniel decides to find out why. A gothic story about the love of books and the secrets of the past."
+      }
+    ]
+  },
+  {
+    "fullName": "Viktor Lysenko",
+    "email": "viktor.lysenko@example.com",
+    "books": [
+      {
+        "name": "Brave New World",
+        "author": "Aldous Huxley",
+        "photo": "https://covers.openlibrary.org/b/id/8231823-L.jpg",
+        "description": "In the World State people are grown in bottles and sorted into castes in advance, and any sadness is cured with a pill of soma. Everyone is content until the Savage, raised on Shakespeare, enters this world. A dystopia where freedom is taken away not by fear but by carefree happiness."
+      },
+      {
+        "name": "Animal Farm",
+        "author": "George Orwell",
+        "photo": "https://covers.openlibrary.org/b/id/11261770-L.jpg",
+        "description": "The animals drive out the farmer and build their own society where all are equal. But very soon the pigs, led by Napoleon, announce that some animals are more equal than others. A short, bitter fable about how a revolution turns into a dictatorship."
+      },
+      {
+        "name": "The Catcher in the Rye",
+        "author": "J. D. Salinger",
+        "photo": "https://covers.openlibrary.org/b/id/9273490-L.jpg",
+        "description": "Sixteen-year-old Holden Caulfield is expelled from school and spends a few days wandering wintry New York, afraid to go home. Everything around him seems phony, and he has no wish to grow up. A novel about teenage loneliness, written so honestly it reads like a diary."
+      },
+      {
+        "name": "Lord of the Flies",
+        "author": "William Golding",
+        "photo": "https://covers.openlibrary.org/b/id/8684447-L.jpg",
+        "description": "After a plane crash, a group of English schoolboys is stranded on a desert island without a single adult. At first they try to set rules and keep a signal fire going, but order quickly gives way to fear and cruelty. A disturbing fable about what is left of civilization without its rules."
+      },
+      {
+        "name": "To Kill a Mockingbird",
+        "author": "Harper Lee",
+        "photo": "https://covers.openlibrary.org/b/id/14351077-L.jpg",
+        "description": "A small town in Alabama in the 1930s. Lawyer Atticus Finch defends a Black man unjustly accused of a crime, and his daughter Scout sees it all through a child's eyes. A warm yet stern book about justice, prejudice and courage."
+      },
+      {
+        "name": "The Old Man and the Sea",
+        "author": "Ernest Hemingway",
+        "photo": "https://covers.openlibrary.org/b/id/463307-L.jpg",
+        "description": "The old Cuban fisherman Santiago has gone eighty-four days without a catch. At last he sails far out and hooks a giant marlin, which he fights for days. A short novel about dignity, endurance and a man who can be destroyed but not defeated."
+      }
+    ]
+  }
+]
