@@ -1,6 +1,7 @@
 import { useState } from "react";
-import { Users } from "lucide-react";
+import { Plus, Users } from "lucide-react";
 
+import { Button } from "@/components/ui/button";
 import { toast } from "@/components/ui/toast";
 import { useAdminUsers } from "@/hooks/use-admin-users";
 import { useAuthStore } from "@/lib/store/auth.store";
@@ -9,6 +10,7 @@ import type { AdminUser } from "@/types/types";
 import { AdminEmpty, AdminLoading } from "@/components/admin/admin-states";
 import { AdminToolbar } from "@/components/admin/admin-toolbar";
 import { matchesSearch } from "@/components/admin/matches-search";
+import { AddUserDialog } from "./add-user-dialog";
 import { DeleteUserDialog } from "./delete-user-dialog";
 import { EditUserDialog } from "./edit-user-dialog";
 import { UsersTable } from "./users-table";
@@ -19,6 +21,7 @@ export function UsersTab() {
   const { users, setUsers, loading } = useAdminUsers();
 
   const [search, setSearch] = useState("");
+  const [addOpen, setAddOpen] = useState(false);
   const [editOpen, setEditOpen] = useState(false);
   const [editingUser, setEditingUser] = useState<AdminUser | null>(null);
   const [deletingUser, setDeletingUser] = useState<AdminUser | null>(null);
@@ -30,6 +33,12 @@ export function UsersTab() {
   const summary = loading
     ? "Loading users..."
     : `${visibleUsers.length} of ${users.length} users`;
+
+  const handleAdd = (user: AdminUser) => {
+    setUsers((prev) => [user, ...prev]);
+    toast.add({ type: "success", description: "User added" });
+    setAddOpen(false);
+  };
 
   const openEdit = (user: AdminUser) => {
     setEditingUser(user);
@@ -67,7 +76,12 @@ export function UsersTab() {
         onSearchChange={setSearch}
         placeholder="Search by name or email"
         summary={summary}
-      />
+      >
+        <Button onClick={() => setAddOpen(true)}>
+          <Plus data-icon="inline-start" />
+          Add user
+        </Button>
+      </AdminToolbar>
 
       <UsersList
         loading={loading}
@@ -76,6 +90,12 @@ export function UsersTab() {
         currentUserId={currentUser?.id}
         onEdit={openEdit}
         onDelete={setDeletingUser}
+      />
+
+      <AddUserDialog
+        open={addOpen}
+        onOpenChange={setAddOpen}
+        onSubmit={handleAdd}
       />
 
       <EditUserDialog
@@ -122,7 +142,7 @@ function UsersList({
         description={
           searching
             ? "Try a different name or email."
-            : "Registered users will appear here."
+            : 'Use "Add user" to create the first one.'
         }
       />
     );

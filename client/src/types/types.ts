@@ -54,6 +54,10 @@ export interface AdminUser extends User {
 
 export type AdminUserInput = Pick<AdminUser, "fullName" | "email" | "role">;
 
+export interface NewAdminUserInput extends AdminUserInput {
+  password: string;
+}
+
 export interface AdminBook extends UserBook {
   owner: {
     id: string;

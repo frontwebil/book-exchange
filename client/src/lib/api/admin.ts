@@ -4,11 +4,17 @@ import type {
   AdminBookInput,
   AdminUser,
   AdminUserInput,
+  NewAdminUserInput,
 } from "@/types/types";
 
 export const getAdminUsers = async () => {
   const { data } = await api.get<{ users: AdminUser[] }>("/admin/users");
   return data.users;
+};
+
+export const createAdminUser = async (values: NewAdminUserInput) => {
+  const { data } = await api.post<{ user: AdminUser }>("/admin/users", values);
+  return data.user;
 };
 
 export const updateAdminUser = async (id: string, values: AdminUserInput) => {

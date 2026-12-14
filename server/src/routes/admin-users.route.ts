@@ -1,4 +1,5 @@
 import { Router } from "express";
+import bcrypt from "bcrypt";
 import { requireAdmin, requireAuth } from "../middleware/auth.middleware.js";
 import { prisma } from "../config/prisma.js";
 import { Prisma } from "../generated/prisma/client.js";
@@ -29,6 +30,68 @@ router.get("/", async (req, res) => {
     });
   } catch (error) {
     console.error("Admin get users error:", error);
+    res.status(500).json({ message: "Internal server error" });
+  }
+});
+
+router.post("/", async (req, res) => {
+  try {
+    const { fullName, email, password, role } = req.body;
+
+    if (typeof fullName !== "string" || !fullName.trim()) {
+      res.status(400).json({ message: "Name is required" });
+      return;
+    }
+
+    if (fullName.trim().length > 100) {
+      res.status(400).json({ message: "Name is too long (max 100 characters)" });
+      return;
+    }
+
+    if (typeof email !== "string" || !email.includes("@")) {
+      res.status(400).json({ message: "A valid email is required" });
+      return;
+    }
+
+    if (typeof password !== "string" || password.length < 8) {
+      res
+        .status(400)
+        .json({ message: "Password must be at least 8 characters" });
+      return;
+    }
+
+    if (role !== "USER" && role !== "ADMIN") {
+      res.status(400).json({ message: "Role must be USER or ADMIN" });
+      return;
+    }
+
+    const user = await prisma.user.create({
+      data: {
+        fullName: fullName.trim(),
+        email: email.trim().toLowerCase(),
+        password: await bcrypt.hash(password, 10),
+        role,
+      },
+      select: {
+        id: true,
+        fullName: true,
+        email: true,
+        role: true,
+        createdAt: true,
+      },
+    });
+
+    res.status(201).json({ user: { ...user, booksCount: 0 } });
+  } catch (error) {
+    if (
+      error instanceof Prisma.PrismaClientKnownRequestError &&
+      error.code === "P2002"
+    ) {
+      res.status(409).json({ message: "Email is already registered" });
+      return;
+    }
+
+    console.error("Admin create user error:", error);
     res.status(500).json({ message: "Internal server error" });
   }
 });
